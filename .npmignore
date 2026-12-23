@@ -16,6 +16,7 @@ site
 .eslintignore
 .env.example
 tsconfig.json
+tsconfig-cjs.json
 .scannerwork
 sonar-project.properties
 coverage
@@ -25,3 +26,5 @@ coverage
 .npmrc
 junit.xml
 .github
+tsdown.config.ts
+vitest.config.ts

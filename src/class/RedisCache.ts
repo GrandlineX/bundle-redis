@@ -1,5 +1,9 @@
 import { createClient } from 'redis';
-import { CoreCache, ICoreKernelModule, IEntity } from '@grandlinex/core';
+import {
+  CoreCache,
+  type ICoreKernelModule,
+  type IEntity,
+} from '@grandlinex/core';
 
 /**
  * @class RedisCache
@@ -10,7 +14,7 @@ export default abstract class RedisCache extends CoreCache {
 
   constructor(
     chanel: string,
-    module: ICoreKernelModule<any, any, any, any, any>
+    module: ICoreKernelModule<any, any, any, any, any>,
   ) {
     super(chanel, module);
     const store = this.getModule().getKernel().getConfigStore();
@@ -73,7 +77,7 @@ export default abstract class RedisCache extends CoreCache {
   }
 
   async stop(): Promise<void> {
-    await this.client.disconnect();
+    this.client.destroy();
   }
 
   parseKey(key: string): string {
@@ -99,7 +103,7 @@ export default abstract class RedisCache extends CoreCache {
 
   async getE<R extends IEntity>(
     className: string,
-    e_id: string
+    e_id: string,
   ): Promise<R | null> {
     const data = await this.client.get(this.parseEntityKey(className, e_id));
     if (!data) {
@@ -116,7 +120,7 @@ export default abstract class RedisCache extends CoreCache {
   async setE<R extends IEntity>(className: string, val: R): Promise<void> {
     await this.client.set(
       this.parseEntityKey(className, val.e_id),
-      JSON.stringify(val)
+      JSON.stringify(val),
     );
   }
 }
