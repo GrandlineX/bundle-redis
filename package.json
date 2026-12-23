@@ -1,7 +1,7 @@
 {
   "name": "@grandlinex/bundle-redis",
   "version": "4.0.0-alpha.1",
-  "description": "",
+  "description": "Redis as the cache of a GrandLineX module",
   "type": "module",
   "exports": {
     ".": {
@@ -67,6 +67,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/GrandlineX/bundle-redis"
+    "url": "git+https://github.com/GrandlineX/bundle-redis.git"
+  },
+  "homepage": "https://www.grandlinex.com/docs/packages/bundle-redis/",
+  "bugs": {
+    "url": "https://github.com/GrandlineX/bundle-redis/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

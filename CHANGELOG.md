@@ -10,6 +10,7 @@ Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
 - Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
 - Breaking: the keys of cached entities contain a version, `parseEntityKey` needs it as third argument
 - Cached entities expire, before they stayed until they were deleted
+- The README describes installation, use and settings, and links to the new documentation
 ### Fixed
 - `clearAllE` clears the entity, before it did nothing and old data came back
 - Fields with a date are a `Date` in objects from the cache, before they were text
