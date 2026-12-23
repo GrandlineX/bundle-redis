@@ -1,7 +1,12 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## [3.0.0] - Unreleased
+## [4.0.0-alpha.1] - Unreleased
+### Changed
+- Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+
+## [3.0.0]
+Not published on npm, part of version 4.
 Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
 ### Changed
 - Breaking: `@grandlinex/core` 3.0.0 is a peer dependency, install it yourself
