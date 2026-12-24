@@ -1,20 +1,17 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
-### Changed
-- The npm package no longer contains `CHANGELOG.md` and `MIGRATION.md`, both files are in the repository
-
-## [4.0.0-alpha.1] - Unreleased
+## [4.0.0] - 2026-12-24
 Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
 ### Added
 - `set` and `get` accept any value, `set` a lifetime, and there are `getOrSet` and `scope`, see the changelog of `core`
 - `entityTtl`: lifetime of cached entities in seconds, one hour by default
 ### Changed
-- Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+- Breaking: needs `@grandlinex/core` 4.0, any patch version
 - Breaking: the keys of cached entities contain a version, `parseEntityKey` needs it as third argument
 - Cached entities expire, before they stayed until they were deleted
 - The README describes installation, use and settings, and links to the new documentation
+- The npm package no longer contains `CHANGELOG.md` and `MIGRATION.md`, both files are in the repository
 ### Fixed
 - `clearAllE` clears the entity, before it did nothing and old data came back
 - Fields with a date are a `Date` in objects from the cache, before they were text

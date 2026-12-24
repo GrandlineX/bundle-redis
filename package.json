@@ -1,6 +1,6 @@
 {
   "name": "@grandlinex/bundle-redis",
-  "version": "4.0.0-alpha.1",
+  "version": "4.0.0",
   "description": "Redis as the cache of a GrandLineX module",
   "type": "module",
   "exports": {
@@ -44,7 +44,7 @@
     "redis": "6.4.0"
   },
   "peerDependencies": {
-    "@grandlinex/core": "4.0.0-alpha.1"
+    "@grandlinex/core": "~4.0.0"
   },
   "devDependencies": {
     "@types/node": "24.13.3",
